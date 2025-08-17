@@ -1,0 +1,30 @@
+{
+  "name": "connect-api",
+  "version": "1.0.0",
+  "description": "Node.js project",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app",
+    "dev": "node --watch --env-file=.env app",
+    "db:init": "node scripts/initDB.js"
+  },
+  "keywords": [
+    "node",
+    "javascript",
+    "api",
+    "backend"
+  ],
+  "author": "Arbel Zagagi",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
