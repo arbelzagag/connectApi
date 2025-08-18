@@ -63,15 +63,15 @@ x-api-password: dev-secret-pass
 ```
 
 ### Add a Category
-- **POST** `http://localhost:8000/api/category`
+- **POST** `http://localhost:8000/category`
 - **Body (JSON)**:
 ```json
 { "name": "Crossfit10" }
 ```
 
 ### Create or Update an Item
-- **POST** (create) `http://localhost:8000/api/items`
-- **PUT**  (update)  `http://localhost:8000/api/items/:id`
+- **POST** (create) `http://localhost:8000/items`
+- **PUT**  (update)  `http://localhost:8000/items/:id`
 - **Body (JSON)**:
 ```json template:
 {
@@ -85,15 +85,15 @@ x-api-password: dev-secret-pass
 ```
 
 ### Search Items
-- **GET** `http://localhost:8000/api/items/search?q=Membership`
+- **GET** `http://localhost:8000/items/search?q=Membership`
 
 ### Quick GET checks
-- **GET** `http://localhost:8000/api/items`
-- **GET** `http://localhost:8000/api/items/1`
-- **GET** `http://localhost:8000/api/category/1`
+- **GET** `http://localhost:8000/items`
+- **GET** `http://localhost:8000/items/:id`
+- **GET** `http://localhost:8000/category/:id`
 
 ---
 ### Delete
-- **DELETE** `http://localhost:8000/api/items/:id`
+- **DELETE** `http://localhost:8000/items/:id`
 
 
